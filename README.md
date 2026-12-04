@@ -25,13 +25,6 @@ El proyecto se encuentra en su **etapa inicial de desarrollo**. El objetivo prin
 - **Lenguaje:** Python 3.x
 - **Interfaz gráfica / Multimedia:** *`tkinter` / `PyQt` / `CustomTkinter` + `pygame` / `vlc` / `pydub`)*
 
-reproductor-multimedia/
-├── main.py            # Punto de entrada de la aplicación
-├── player/            # Lógica de reproducción y control multimedia
-├── ui/                # Ventanas, botones y componentes visuales
-├── requirements.txt   # Librerías necesarias
-└── README.md
-
 ## Cómo ejecutar el proyecto
 
 1. Clona o descarga este repositorio:
